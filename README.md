@@ -22,6 +22,17 @@
 | **Network** | <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" height="40" alt="Cisco"> |
 | **Database** | <img src="https://skillicons.dev/icons?i=postgres,supabase" alt="PostgreSQL, Supabase"> |
 
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kimu441&show_icons=true&hide_border=true&bg_color=f6f8fa&title_color=5b5bd6&icon_color=5b5bd6&text_color=1f2328&border_radius=14" height="165" alt="kimu441's GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kimu441&layout=compact&hide_border=true&bg_color=f6f8fa&title_color=5b5bd6&text_color=1f2328&border_radius=14" height="165" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kimu441&hide_border=true&background=f6f8fa&ring=5b5bd6&fire=5b5bd6&currStreakLabel=5b5bd6&sideLabels=1f2328&currStreakNum=1f2328&sideNums=1f2328&dates=59636e&border_radius=14" alt="GitHub streak">
+</p>
+
 ## Apps — [futari apps](https://futari-apps.pages.dev)
 
 <table>
