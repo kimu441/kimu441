@@ -33,6 +33,10 @@
   <img src="https://streak-stats.demolab.com?user=kimu441&hide_border=true&background=f6f8fa&ring=5b5bd6&fire=5b5bd6&currStreakLabel=5b5bd6&sideLabels=1f2328&currStreakNum=1f2328&sideNums=1f2328&dates=59636e&border_radius=14" alt="GitHub streak">
 </p>
 
+<p align="center">
+  <img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution graph">
+</p>
+
 ## Apps — [futari apps](https://futari-apps.pages.dev)
 
 <table>

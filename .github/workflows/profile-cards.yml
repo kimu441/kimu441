@@ -1,0 +1,28 @@
+# 3D 草を毎日生成してリポジトリにコミットする
+name: Profile 3D contrib
+
+on:
+  schedule:
+    - cron: "0 15 * * *" # 毎日 0:00 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 3D contributions
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update 3D contribution graph"
+          file_pattern: "profile-3d-contrib/*.svg"
